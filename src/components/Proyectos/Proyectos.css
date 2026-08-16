@@ -1,0 +1,147 @@
+/* src/components/Proyectos/Proyectos.css */
+
+.proyectos {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    box-sizing: border-box;
+
+    text-align: center;
+
+    scroll-margin-top: 100px;
+}
+
+.proyectos h2 {
+    font-size: 1.8rem;
+}
+
+.proyectos__grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(260px, 1fr)
+    );
+
+    gap: 2rem;
+
+    margin-top: 2rem;
+}
+
+.tarjeta-proyecto {
+    width: 100%;
+    box-sizing: border-box;
+
+    background-color: #4c8559;
+
+    border-radius: 12px;
+
+    padding: 1.2rem;
+
+    transition: transform 0.2s ease;
+}
+
+.tarjeta-proyecto:hover {
+    transform: translateY(-6px);
+}
+
+.tarjeta-proyecto__imagen {
+    width: 100%;
+    max-width: 400px;
+
+    height: 250px;
+
+    margin: 0 auto;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+.tarjeta-proyecto__titulo {
+    margin-top: 0.8rem;
+}
+
+.tarjeta-proyecto__descripcion {
+    color: black;
+
+    margin-top: 0.4rem;
+
+    font-size: 0.95rem;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .proyectos {
+        padding: 0 1rem;
+    }
+
+    .proyectos__grid {
+        gap: 1.5rem;
+    }
+
+    .tarjeta-proyecto__imagen {
+        height: 220px;
+    }
+}
+
+/* Móvil */
+@media (max-width: 600px) {
+
+    .proyectos h2 {
+        font-size: 1.5rem;
+    }
+
+    .proyectos__grid {
+        grid-template-columns: 1fr;
+
+        gap: 1rem;
+
+        margin-top: 1.5rem;
+    }
+
+    .tarjeta-proyecto {
+        padding: 1rem;
+    }
+
+    .tarjeta-proyecto__imagen {
+        width: 100%;
+        height: auto;
+
+        max-height: 220px;
+
+        object-fit: cover;
+    }
+
+    .tarjeta-proyecto__titulo {
+        font-size: 1.1rem;
+    }
+
+    .tarjeta-proyecto__descripcion {
+        font-size: 0.9rem;
+    }
+}
+
+/* Móvil muy angosto */
+@media (max-width: 380px) {
+    .tarjeta-proyecto__imagen {
+        max-height: 180px;
+    }
+
+    .tarjeta-proyecto__titulo {
+        font-size: 1rem;
+    }
+
+    .tarjeta-proyecto__descripcion {
+        font-size: 0.85rem;
+    }
+}

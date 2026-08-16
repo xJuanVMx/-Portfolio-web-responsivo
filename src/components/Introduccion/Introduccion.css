@@ -1,0 +1,64 @@
+/* src/components/Introduccion/Introduccion.css */
+
+.introduccion {
+    width: 100%;
+    max-width: 700px;
+
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    box-sizing: border-box;
+
+    text-align: center;
+
+    scroll-margin-top: 100px;
+}
+
+.introduccion h2 {
+    font-size: 1.8rem;
+}
+
+.introduccion__texto {
+    margin-top: 1rem;
+
+    line-height: 1.7;
+
+    color: black;
+
+    font-size: 1.05rem;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .introduccion {
+        padding: 0 1rem;
+    }
+}
+
+/* Móvil */
+@media (max-width: 600px) {
+
+    .introduccion h2 {
+        font-size: 1.5rem;
+    }
+
+    .introduccion__texto {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+}
+
+/* Móvil muy angosto */
+@media (max-width: 380px) {
+    .introduccion h2 {
+        font-size: 1.3rem;
+    }
+
+    .introduccion__texto {
+        font-size: 0.9rem;
+    }
+}

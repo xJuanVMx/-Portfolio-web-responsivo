@@ -1,0 +1,93 @@
+/* src/components/Estudios/Estudios.css */
+
+.estudios {
+    width: 100%;
+    max-width: 700px;
+
+    margin: 0 auto;
+    padding: 0 1.5rem;
+
+    text-align: center;
+
+    scroll-margin-top: 100px;
+}
+
+.estudios h2 {
+    font-size: 1.8rem;
+}
+
+.estudios__lista {
+    list-style: none;
+
+    margin-top: 1.5rem;
+
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 1.2rem;
+}
+
+.estudios__item {
+    width: 100%;
+
+    background-color: #4c8559;
+
+    padding: 1rem 1.5rem;
+
+    border-radius: 10px;
+
+    box-sizing: border-box;
+}
+
+.estudios__item h3 {
+    margin: 0;
+}
+
+.estudios__item p {
+    color: black;
+
+    margin-top: 0.3rem;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+    .estudios {
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .estudios h2 {
+        font-size: 1.5rem;
+    }
+
+    .estudios__item {
+        padding: 1rem;
+    }
+
+    .estudios__item h3 {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .estudios__item p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .estudios__item h3 {
+        font-size: 0.9rem;
+    }
+
+    .estudios__item p {
+        font-size: 0.85rem;
+    }
+}
